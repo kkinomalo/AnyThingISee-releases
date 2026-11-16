@@ -1,0 +1,36 @@
+AnyThingISee Free Edition License Agreement
+Agreement ID: free-1.0
+Version 1.0 | Effective date: 2026-11-16
+
+This agreement governs free use of AnyThingISee's proprietary components. Separately licensed third-party components are covered by section 6. Selecting acceptance in the installer means you agree to these terms. If you do not agree, cancel installation.
+
+1. Scope and licensor
+"Software" means the AnyThingISee executables, proprietary scripts, interface resources and documentation supplied as Free Edition with this agreement. "Licensor" means the copyright holders of those proprietary components or a distributor authorized to grant this license. Ownership and rights not expressly granted remain with their holders.
+
+2. Free use
+The Licensor grants individuals and organizations complying with this agreement a worldwide, nonexclusive, no-charge license to install and run the Software and make necessary backup copies. Personal, educational, research, business and commercial use are included. This Free Edition requires no purchase, subscription or license key and has no fixed usage expiry. This agreement does not transfer ownership of your input files, annotations, patches or analysis output to the Licensor. Rights in third-party files and output remain subject to the rights applicable to them.
+
+3. Free and future paid editions
+The Licensor may offer paid editions with different features, support or services under separate prices and agreements. This Free Edition license does not entitle you to paid editions or all future features, updates or support. Introducing a paid edition does not retroactively charge for or terminate the right to use a free version already supplied under this agreement. Purchases and subscriptions require separate express consent; accepting this agreement does not authorize a payment. New agreements apply to new versions offered under those agreements and accepted by you; they do not automatically replace the agreement for copies you already received.
+
+4. Proprietary source and redistribution
+This is not an open-source license for AnyThingISee's proprietary source and does not promise to supply that source. Shipping scripts or resources in readable form for operation does not separately grant permission to publish, modify or reuse proprietary parts.
+You may share the official Free Edition installer or official portable distribution unchanged, retaining this agreement and all third-party licenses and notices, without charging for the Software itself. Do not present an unofficial distribution as official. Selling or sublicensing proprietary components separately, or redistributing a modified product, requires separate permission from the Licensor. Ordinary use that creates settings, projects, analysis files or output is not restricted by this clause. Mandatory law and the rights granted by third-party licenses in section 6 take precedence over these restrictions.
+
+5. Lawful use
+You are responsible for handling targets you are entitled to analyze or execute in accordance with applicable law. This agreement does not authorize access to another party's systems, software or data. Do not use the product name or logo to falsely imply endorsement, affiliation or an official distribution.
+
+6. Third-party components and open-source rights
+Third-party components, including the Ghidra decompiler core, Zydis, Zycore, zlib and WebView2, are governed by their respective copyright holders' separate licenses. Those licenses and notices are included in the installation's licenses directory. This agreement's restrictions concerning proprietary source, modification, redistribution, termination or otherwise do not reduce or replace rights granted by those licenses. In a conflict, the third-party license controls for that component. This agreement does not claim ownership of third-party components or imply their authors endorse AnyThingISee.
+
+7. Availability and liability
+To the extent permitted by law, the Software is supplied as is, without warranties of completeness or accuracy of analysis, fitness for a particular purpose or uninterrupted operation. Disassembly and decompilation may require checking against original instructions; retain original files and backups of important data. To the extent permitted by law, the Licensor is not liable for indirect loss, lost profits or data loss resulting from use. This clause does not exclude liability for intentional misconduct or gross negligence, or warranties, liability or consumer rights that cannot lawfully be excluded.
+
+8. Termination
+You may terminate by ceasing use and deleting your Software copies. Your license to the proprietary components ends if you materially breach this agreement and do not remedy the breach within 30 days after written notice from the Licensor. Upon termination, stop using and redistributing those proprietary components and delete their copies. You need not delete your own files, projects or output. Separate licenses for third-party components remain governed by their own terms. The mere introduction of a paid edition does not terminate this license.
+
+9. General terms and language
+If a provision cannot be enforced, the remaining provisions continue to the extent possible. Mandatory law prevails, and this agreement does not remove nonwaivable rights. Korean is the original text; English and Japanese are translations for convenience. In case of a difference in interpretation, the Korean text controls to the extent permitted by law. The authoritative language of a third-party license is determined by that license.
+
+Copyright (c) 2026 AnyThingISee copyright holders.
+Rights reserved in proprietary components. Third-party components belong to their respective rights holders.

@@ -1,0 +1,17 @@
+AnyThingISee Free Edition uses the proprietary license agreement free-1.0.
+
+Read the complete agreement:
+  licenses/AnyThingISee-Free-ko.txt (Korean original)
+  licenses/AnyThingISee-Free-en.txt (English translation)
+  licenses/AnyThingISee-Free-ja.txt (Japanese translation)
+
+The current Free Edition permits free personal and organizational use,
+including commercial use, under those terms. Our proprietary source is not
+offered under an open-source license. Future paid editions require separate
+terms and do not retroactively convert an existing free license into a paid one.
+
+Third-party components remain governed by their own licenses. See
+THIRD-PARTY-NOTICES.md and licenses/. This agreement does not reduce the rights
+granted under those licenses.
+
+Copyright (c) 2026 AnyThingISee copyright holders.
