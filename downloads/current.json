@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "product": "AnyThingISee",
-  "version": "0.2.4",
-  "cohort": "0.2.4-preview.1",
+  "version": "0.2.5",
+  "cohort": "0.2.5-preview.1",
   "channel": "preview",
-  "tag": "v0.2.4-preview.1",
-  "release_url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/tag/v0.2.4-preview.1",
-  "published_at": "2026-12-07T02:32:36Z",
-  "common_source_sha256": "b336d8188016ca64d277935accf3ef6f2f09dc38fea5bd0627581d562d03f600",
+  "tag": "v0.2.5-preview.1",
+  "release_url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/tag/v0.2.5-preview.1",
+  "published_at": "2026-12-07T03:09:07Z",
+  "common_source_sha256": "2384f064719908b11eb51875752dc082664d79f186531c48826e390c5ce36869",
   "platforms": {
     "windows-x64": {
-      "filename": "AnyThingISee-0.2.4-preview.1-windows-x64-setup.exe",
-      "url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.4-preview.1/AnyThingISee-0.2.4-preview.1-windows-x64-setup.exe",
-      "sha256": "04173fd8692912c5d57297163136456ada9e1896d587a48468aae757f02ef186",
-      "size_bytes": 23549385,
+      "filename": "AnyThingISee-0.2.5-preview.1-windows-x64-setup.exe",
+      "url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.5-preview.1/AnyThingISee-0.2.5-preview.1-windows-x64-setup.exe",
+      "sha256": "fe2e716fc5ad8b88560b2678a31edb4f9c6cef2b01fa6e8831fbc4f415261a4e",
+      "size_bytes": 23560802,
       "signed": false
     },
     "macos-arm64": {
-      "filename": "AnyThingISee-0.2.4-preview.1-macos-arm64.pkg",
-      "url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.4-preview.1/AnyThingISee-0.2.4-preview.1-macos-arm64.pkg",
-      "sha256": "8382c96c617fc8b6f864604d73a16dea605bc6c7ad17e4ef3c5479e1f2d3913d",
-      "size_bytes": 80876207,
+      "filename": "AnyThingISee-0.2.5-preview.1-macos-arm64.pkg",
+      "url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.5-preview.1/AnyThingISee-0.2.5-preview.1-macos-arm64.pkg",
+      "sha256": "7bd06dad71a665ff9ba9519806c4f1fbba0c1d24a725318a5df34dbe5bebad8f",
+      "size_bytes": 80889244,
       "signed": false,
       "minimum_os": "15.0",
       "notarized": false
     }
   },
-  "checksums_url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.4-preview.1/SHA256SUMS.txt",
-  "manifest_url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.4-preview.1/download-manifest.json"
+  "checksums_url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.5-preview.1/SHA256SUMS.txt",
+  "manifest_url": "https://github.com/kkinomalo/AnyThingISee-releases/releases/download/v0.2.5-preview.1/download-manifest.json"
 }
